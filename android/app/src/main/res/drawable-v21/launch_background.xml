@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light launch background: gradient + centered light splash image -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Gradient background matching app (WhatsApp-like) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#FF25D366"
+                android:endColor="#FF128C7E" />
+        </shape>
+    </item>
+
+    <!-- Centered splash image for light theme -->
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/lightsplash" />
+    </item>
+</layer-list>

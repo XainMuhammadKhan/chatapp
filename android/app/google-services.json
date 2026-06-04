@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "250378297317",
+    "project_id": "chatapp-2d35e",
+    "storage_bucket": "chatapp-2d35e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250378297317:android:c9b8c150880b8b71e5990c",
+        "android_client_info": {
+          "package_name": "com.example.chatapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "250378297317-6cq2qop47ndihidvrdl4attu0fi9618j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.chatapp",
+            "certificate_hash": "9f46bdef7e24c0d7a1ff158a52261274915081b0"
+          }
+        },
+        {
+          "client_id": "250378297317-ua41vvjnqb0uvdqg6e45itruapivjj42.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWwPFVIqclLBAdskfWaDUxMOMbl6zrM84"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "250378297317-ua41vvjnqb0uvdqg6e45itruapivjj42.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "250378297317-ftr6q7a03a6t02dp07fc67ggapop3vtp.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.chatapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
